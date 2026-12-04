@@ -2,7 +2,8 @@
 // phpBB 3.0.x auto-generated configuration file
 // Do not change anything in this file!
 $dbms = 'sqlite3';
-$dbhost = '/data/forum.db';
+$forum_db_path = getenv('FORUM_DB_PATH');
+$dbhost = ($forum_db_path !== false && $forum_db_path !== '') ? $forum_db_path : '/data/forum.db';
 $dbport = '';
 $dbname = '';
 $dbuser = '';

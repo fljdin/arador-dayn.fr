@@ -16,6 +16,9 @@ docker run -d -p 8080:8080 \
     --name arador-dayn local/arador-dayn:5.6-alpine
 ```
 
+SQLite database should live in /data.
+Use `FORUM_DB_PATH` to name the file (default: `/data/forum.db`)
+
 ## Brevo API
 
 Use your Brevo API key as an environment variable.
