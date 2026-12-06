@@ -49,6 +49,7 @@ class dbal_sqlite3 extends dbal
 		try
 		{
 			$this->dbo = new \SQLite3($this->server, SQLITE3_OPEN_READWRITE | SQLITE3_OPEN_CREATE);
+			$this->dbo->busyTimeout(5000);
 			$this->db_connect_id = true;
 		}
 		catch (Exception $e)
